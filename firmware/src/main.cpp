@@ -140,9 +140,12 @@ void setup() {
   bus.begin(BUS_BAUD, BUS_RX_PIN, BUS_TX_PIN);
   delay(200);
 
+  // Initialize goal targets to the home pose but DO NOT energize the arm on boot:
+  // torque stays OFF until the host explicitly sends a command (goal/home/torque).
+  // This keeps the arm limp and motionless across every reset and re-flash — the
+  // safe default once real servos are wired and powered.
   for (uint8_t i = 0; i < NUM_JOINTS; i++) goalPos[i] = JOINT_HOME[i];
-  setTorque(true);
-  goHome();
+  torqueOn = false;
   sendReady();
 }
 
