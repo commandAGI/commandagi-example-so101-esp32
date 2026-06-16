@@ -14,3 +14,7 @@ build/
 # Editors / OS
 .vscode/
 .DS_Store
+
+# PlatformIO/IDF auto-generated build artifact
+idf_component.yml
+**/idf_component.yml
