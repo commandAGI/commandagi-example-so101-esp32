@@ -51,15 +51,15 @@ gripper` at servo IDs 1..6.
 
 ## Control vocabulary
 
-| action | payload | effect |
-|--------|---------|--------|
-| `joint` | `{name, value}` | set one joint (`value` −1..1; gripper 0..1) |
-| `pose` | `{shoulder_pan: .., elbow_flex: .., ...}` | set several joints at once |
-| `gripper` | `{value}` | 0 = closed, 1 = open |
-| `home` / `reset` | — | go to the rest pose |
-| `stop` | — | hold current targets |
-| `move` / `back` | `{speed}` | jog `shoulder_lift` ± (default drive buttons) |
-| `turn` | `{dir, rate}` | jog `shoulder_pan` ± |
+| action           | payload                                   | effect                                        |
+| ---------------- | ----------------------------------------- | --------------------------------------------- |
+| `joint`          | `{name, value}`                           | set one joint (`value` −1..1; gripper 0..1)   |
+| `pose`           | `{shoulder_pan: .., elbow_flex: .., ...}` | set several joints at once                    |
+| `gripper`        | `{value}`                                 | 0 = closed, 1 = open                          |
+| `home` / `reset` | —                                         | go to the rest pose                           |
+| `stop`           | —                                         | hold current targets                          |
+| `move` / `back`  | `{speed}`                                 | jog `shoulder_lift` ± (default drive buttons) |
+| `turn`           | `{dir, rate}`                             | jog `shoulder_pan` ±                          |
 
 ## Safety
 
