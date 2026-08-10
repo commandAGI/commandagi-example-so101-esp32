@@ -1,5 +1,5 @@
 # Until the SDK is on PyPI, install it straight from the public repo:
-commandagi @ git+https://github.com/commandAGI/commandagi-python.git
+commandagi @ git+https://github.com/CommandAGI/commandagi-python.git
 pyserial>=3.5
 opencv-python>=4.5
 pillow>=9.0
